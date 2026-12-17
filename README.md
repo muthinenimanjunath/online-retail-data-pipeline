@@ -4,7 +4,7 @@
 
 A small end-to-end data project: load about 540,000 e-commerce transactions, clean them with pandas,
 store them in SQLite, and serve them through a Flask app where users can browse, search and add
-records. Built as a group project for DAB 111 at Humber College.
+records. Built as a group project for DAB 111 at St. Clair College.
 
 ## Project Overview
 
