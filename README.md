@@ -1,18 +1,25 @@
-# DAB111: Group Project - Online Retail Data
+# Online Retail Transactions: Data Pipeline and Flask Web App
+
+![Python](https://img.shields.io/badge/Python-3-blue) ![pandas](https://img.shields.io/badge/pandas-data-150458) ![SQLite](https://img.shields.io/badge/SQLite-database-003B57) ![Flask](https://img.shields.io/badge/Flask-web%20app-green)
+
+A small end-to-end data project: load about 540,000 e-commerce transactions, clean them with pandas,
+store them in SQLite, and serve them through a Flask app where users can browse, search and add
+records. Built as a group project for DAB 111 at Humber College.
 
 ## Project Overview
 
 This project involves storing and presenting transactional retail data through a web application. The dataset contains all transactions occurring between 01/12/2010 and 09/12/2011 for a UK-based online retailer. The data is stored in a SQLite database and is served via a Flask web application. The user can view, add, and search records in the database through a web interface.
 
 ### Features
-- **Data Collection**: The project loads a dataset from a CSV file containing online retail transactions.
+- **Data Collection**: Downloads the raw Excel file of online retail transactions with pandas.
 - **Data Preprocessing**: The data is cleaned and prepared for storage in a SQLite database.
 - **Database**: The data is stored in an SQLite database and can be accessed via Flask.
 - **Web Interface**: A basic web interface is provided for users to view, search, and add records to the database.
 
 ## Project Structure
 
-group-2-project/
+```
+python-group-2-project/
 │
 ├── data_collection/           # Contains scripts for data collection and loading
 │
@@ -29,16 +36,18 @@ group-2-project/
 │   │   └── index.html         # Index page (Homepage)
 │   └── app.py                 # Main Flask application script
 │
-├── Readme.md                  # This file (Project documentation)
+├── main.py                    # Runs collection → cleaning → database load → EDA
+├── README.md                  # This file (Project documentation)
 ├── requirements.txt           # Python dependencies (for installing necessary packages)
+```
 
 ## Setup and Installation
 
 1. **Clone the Repository:**
 
    ```bash
-   git clone <repository_url>
-   cd <project_folder>
+   git clone https://github.com/muthinenimanjunath/python-group-2-project.git
+   cd python-group-2-project
    ```
 
 2. **Set Up a Virtual Environment (Optional, but Recommended):**
@@ -64,7 +73,8 @@ group-2-project/
    python main.py
    ```
 
-   This script will handle the data processing and insert the necessary data into the SQLite database.
+   This script will handle the data processing and insert the necessary data into the SQLite database
+   (`database/retail_sales.db`). The database is generated locally and isn't committed to the repo.
 
 5. **Run the Flask Application (app.py):**
 
@@ -88,6 +98,8 @@ The project provides the following functionality:
 - **About Page**: The `about.html` page provides information about the dataset, including the source and variable definitions.
 
 ## About the Dataset
+
+Source: [UCI Machine Learning Repository, Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail) (Chen, 2012).
 
 The dataset used in this project contains transactional data from an online retail store. The data spans from 01/12/2010 to 09/12/2011 and includes the following fields:
 
