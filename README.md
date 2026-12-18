@@ -1,4 +1,4 @@
-# Online Retail Transactions: Data Pipeline and Flask Web App
+# UK Online Retail Sales: Data Pipeline and Web App
 
 ![Python](https://img.shields.io/badge/Python-3-blue) ![pandas](https://img.shields.io/badge/pandas-data-150458) ![SQLite](https://img.shields.io/badge/SQLite-database-003B57) ![Flask](https://img.shields.io/badge/Flask-web%20app-green)
 
@@ -19,7 +19,7 @@ This project involves storing and presenting transactional retail data through a
 ## Project Structure
 
 ```
-python-group-2-project/
+online-retail-data-pipeline/
 │
 ├── data_collection/           # Contains scripts for data collection and loading
 │
@@ -46,8 +46,8 @@ python-group-2-project/
 1. **Clone the Repository:**
 
    ```bash
-   git clone https://github.com/muthinenimanjunath/python-group-2-project.git
-   cd python-group-2-project
+   git clone https://github.com/muthinenimanjunath/online-retail-data-pipeline.git
+   cd online-retail-data-pipeline
    ```
 
 2. **Set Up a Virtual Environment (Optional, but Recommended):**
